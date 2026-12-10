@@ -1,0 +1,18 @@
+[
+    {
+        "merged": "il.charuzim.app-debug-4:/drawable_ic_star_outline.xml.flat",
+        "source": "il.charuzim.app-main-6:/drawable/ic_star_outline.xml"
+    },
+    {
+        "merged": "/Users/aharon/.gradle/daemon/8.7/il.charuzim.app-debug-4:/font_rubik_bold.ttf.flat",
+        "source": "/Users/aharon/.gradle/daemon/8.7/il.charuzim.app-main-6:/font/rubik_bold.ttf"
+    },
+    {
+        "merged": "/Users/aharon/.gradle/daemon/8.7/il.charuzim.app-debug-4:/font_rubik_medium.ttf.flat",
+        "source": "/Users/aharon/.gradle/daemon/8.7/il.charuzim.app-main-6:/font/rubik_medium.ttf"
+    },
+    {
+        "merged": "/Users/aharon/.gradle/daemon/8.7/il.charuzim.app-debug-4:/font_rubik_regular.ttf.flat",
+        "source": "/Users/aharon/.gradle/daemon/8.7/il.charuzim.app-main-6:/font/rubik_regular.ttf"
+    }
+]

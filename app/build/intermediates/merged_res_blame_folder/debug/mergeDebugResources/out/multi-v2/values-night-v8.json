@@ -1,0 +1,20 @@
+{
+    "logs": [
+        {
+            "outputFile": "il.charuzim.app-mergeDebugResources-2:/values-night-v8/values-night-v8.xml",
+            "map": [
+                {
+                    "source": "/Users/aharon/.config/freebuff-desktop/local-projects/01188bae-f102-4da0-9f6e-bde1de3fd687/app/src/main/res/values-night/themes.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endLines": "7",
+                        "endColumns": "12",
+                        "endOffsets": "445"
+                    }
+                }
+            ]
+        }
+    ]
+}

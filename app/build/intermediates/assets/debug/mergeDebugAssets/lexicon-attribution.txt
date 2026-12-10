@@ -1,0 +1,18 @@
+חרוזים — מקורות המילון
+
+English Wiktionary contributors. Hebrew lexical entries, inflections, pronunciation, categories and roots. Extracted with Wiktextract by Tatu Ylonen and distributed by Kaikki.org. Source dump 2026-10-01; postprocessed extraction 2026-10-30. CC BY-SA 4.0.
+https://en.wiktionary.org/
+https://kaikki.org/dictionary/Hebrew/
+https://creativecommons.org/licenses/by-sa/4.0/
+Individual source pages and contributor histories can be reached from the Hebrew headwords on Wiktionary.
+
+UniMorph Hebrew, annotated by Omer Goldman and derived from Wiktionary. Source revision b2bff12338caa1922e6aeea128c617730f93d334; source license CC BY-SA 3.0. This adaptation redistributes the derived entries under CC BY-SA 4.0.
+https://github.com/unimorph/heb/tree/b2bff12338caa1922e6aeea128c617730f93d334
+https://creativecommons.org/licenses/by-sa/3.0/
+
+Phonikud Knesset Nikud V6, by the Phonikud contributors, based on IsraParlTweet by Guy Morlan and collaborators. Phonikud's annotation is published as MIT, and the underlying corpus is CC BY 4.0. This app ships aggregated individual word forms and frequency counts, with no sentences or speaker metadata.
+https://huggingface.co/datasets/thewh1teagle/phonikud-data/tree/ec9e861cac567737c880111ebc6897f36ae292a0
+https://huggingface.co/datasets/guymorlan/IsraParlTweet
+https://creativecommons.org/licenses/by/4.0/
+
+The imported forms were normalized, filtered, combined and indexed for Hebrew word search. The derived bundled lexicon is available under CC BY-SA 4.0. This notice applies to the lexicon data.
